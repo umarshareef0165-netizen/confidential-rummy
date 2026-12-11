@@ -9,7 +9,7 @@ Neither player — nor anyone reading the blockchain — can see the other's car
 - **Deadline:** Mon Dec 14, 2026, 23:59 AOE (= Tue Dec 15, 4:59 PM PKT / 3:59 AM PT)
 - **Official page:** https://www.zama.org/post/zama-developer-program-mainnet-season-5-confidential-gaming
 - **Submission form:** https://forms.zama.org/zama-developer-program-mainnet-season-5-confidential-gaming
-- **Status:** contract compiles, 4/4 mock-FHEVM tests pass, frontend builds and serves. **NOT yet deployed to Sepolia** — that needs Umar's wallet (see DEPLOY.md).
+- **Status:** contract compiles, 4/4 mock-FHEVM tests pass. Repo public: https://github.com/umarshareef0165-netizen/confidential-rummy. Frontend LIVE: https://confidential-rummy.vercel.app/ (demo mode, honestly labelled). **NOT yet deployed to Sepolia** — that needs Umar's wallet (see DEPLOY.md).
 
 ## Why confidentiality is load-bearing (not a garnish)
 
